@@ -1,83 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ねこ食べ物</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Thêm dòng này vào <head> -->
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>ねこ食べ物</title>
+   <link rel="stylesheet" href="style.css">
+   <!-- Thêm dòng này vào <head> -->
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
-    <!-- HEADER-->
-    <header>
+   <!-- HEADER-->
+   <header>
       <nav class="navbar flex beetwen warapper">
          <a id="menu" href="#" class="logo">ねこ</a>
-         
+
          <!-- DESTOP MENU -->
          <ul class="navlist flex gap-3 ">
-         <li>
-              <a href="#">HOME</a>
-           </li>
-           <li>
-              <a href="#">Menu</a>
-           </li>
-           <li>
-              <a href="#">Services</a>
-           </li>
-           <li>
-              <a href="#">About us</a>
-           </li>
-           <li>
-              <a href="#">Contacts</a>
-           </li>
+            <li>
+               <a href="#">HOME</a>
+            </li>
+            <li>
+               <a href="#">Menu</a>
+            </li>
+            <li>
+               <a href="#">Services</a>
+            </li>
+            <li>
+               <a href="#">About us</a>
+            </li>
+            <li>
+               <a href="#">Contacts</a>
+            </li>
 
-           </ul> 
+         </ul>
 
-           <div class="destop-action flex gap-2">
+         <div class="destop-action flex gap-2">
+            <a href="#" class="cart-icon">
+               <i class="fa-solid fa-bag-shopping"></i>
+               <span class="cart-value">0</span>
+            </a>
+            <a href="#" class="btn">
+               Sign in
+               &nbsp;
+               <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+            <a href="#" class="sushi">
+               <i class="fa-solid fa-bars"></i>
+            </a>
+         </div>
+         <!-- Moblie MENU -->
+         <ul class="moblie-menu">
+            <li>
+               <a href="#">HOME</a>
+            </li>
+            <li>
+               <a href="#">Menu</a>
+            </li>
+            <li>
+               <a href="#">Services</a>
+            </li>
+            <li>
+               <a href="#">About us</a>
+            </li>
+            <li>
+               <a href="#">Contacts</a>
+            </li>
+            <div class="destop-moblie flex gap-2 moblie ">
                <a href="#" class="cart-icon">
-                 <i class="fa-solid fa-bag-shopping"></i>
-                 <span class="cart-value">0</span>
+                  <i class="fa-solid fa-bag-shopping"></i>
+                  <span class="cart-value">0</span>
                </a>
                <a href="#" class="btn">
                   Sign in
                   &nbsp;
                   <i class="fa-solid fa-arrow-right-from-bracket"></i>
                </a>
-               <a href="#" class="sushi">
-                  <i class="fa-solid fa-bars"></i>
-               </a>
-           </div>
-            <!-- Moblie MENU -->
-           <ul class="moblie-menu">
-         <li>
-              <a href="#">HOME</a>
-           </li>
-           <li>
-              <a href="#">Menu</a>
-           </li>
-           <li>
-              <a href="#" >Services</a>
-           </li>
-           <li>
-              <a href="#">About us</a>
-           </li>
-           <li>
-              <a href="#">Contacts</a>
-           </li>
+            </div>
+         </ul>
 
-           </ul> 
-        </nav>
-    </header>
+      </nav>
+   </header>
 
-    <!--SECTIONS PART-->
-    <main>
+   <!--SECTIONS PART-->
+   <main>
+      <section>
+         <div class="hero-section flex warapper gap-4">
+            <div class="content">
+               <h1>
+                  <span class="coler-oishi">美味しい料理 </span><br>をお楽しみください
+               </h1>
+               <p class="para">
+                  じんそくなはいそうで、おいしいりょうりをおなかいっぱいおとどけします。
+               </p>
+               <div class="flex gap-2">
+                  <a href="#" class="btn"> Order</a>
+                  <a href="#" class="social-icon">
+                     <i class="fa-brands fa-facebook"></i>
+                  </a>
+                  <a href="#" class="social-icon">
+                     <i class="fa-brands fa-instagram"></i>
+                  </a>
+                  <a href="#" class="social-icon">
+                     <i class="fa-brands fa-google"></i>
+                  </a>
+                  <a href="#" class="social-icon">
+                     <i class="fa-brands fa-twitter"></i>
+                  </a>
+               </div>
+            </div>
+            <div class="image-container">
+               <img src="./images/section_sanji.jpg" alt="">
+            </div>
+         </div>
+      </section>
 
-    </main>
-    <!--Foof -->
-    <footer>
+      <section>
+         <div class="warapper p-top">
+            <div class="text-center">
+               <h5 class="h5-color"> サービス内容 </h5>
+               <h2> さーびすないよう</h2>
+            </div>
 
-    </footer>
+            <div class="flex text-center">
+               <div class="service-card">
+                  <div class="images-container img-size">
+                     <img src="./images/easy_order2.png">
+                  </div>
+                  <h3>簡単注文</h3>
+                  <p class="para ">わずか数ステップで注文が完了します。</p>
+               </div>
+               <div class="service-card">
+                  <div class="images-container img-size2">
+                     <img src="./images/fast2.jpg">
+                  </div>
+                  <h3>スピード配送</h3>
+                  <p class="para ">いつも時間通り、どこよりも早くお届けします。</p>
+               </div>
+               <div class="service-card">
+                  <div class="images-container img-size3">
+                     <img src="./images/best2.jpg">
+                  </div>
+                  <h3>最高品質</h3>
+                  <p class="para ">早いだけでなく、品質もナンバーワンです。</p>
+               </div>
+            </div>
+
+         </div>
+      </section>
+   </main>
+   <!--Foof -->
+   <footer>
+
+   </footer>
 </body>
+
 </html>
