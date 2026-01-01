@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root{
+    --lead: #000000;
+    --gold-finger: #56c2ed;
+    --eye-ball: #FFFDF7;
+    --pure-white: #000f6e;
+
+}
+body{
+    bottom: var(--eye-ball);
+}
+/* Basic style*/
+
+a{
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: var(--lead);
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+li{
+    list-style: none;
+}
+
+.beetwen{
+    justify-content: space-between;
+}
+
+.gap-2{
+    gap: 2rem;
+}
+
+.gap-3{
+    gap: 3rem;
+}
+
+.warapper{
+    max-width: 1600px;
+    margin: auto;
+    padding-inline: 1.5rem;
+}
+.logo{
+    font-size: 2rem;
+    color: var(--gold-finger);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+
+.btn{
+    display: inline-block;
+    padding: .9rem 2rem;
+    background: var(--gold-finger);
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    box-shadow: rgb(57, 37, 173) 0px 2px 1px;
+    transition: 0.3s ease-in-out;
+}
+
+.btn:hover{
+    background-color: #24d642;
+}
+
+.cart-icon{
+    font-size: 1.3rem;
+    position: relative;
+}
+
+.cart-icon .cart-value{
+    position: absolute;
+    top: 50%;
+    right:  -10px   ;
+    font-size: .85rem;
+    width: 20px;
+    aspect-ratio: 1;
+    border-radius: 100vw;
+    background:var(--gold-finger);
+    color: #000;
+    text-align: center;
+    line-height: 20px;
+}
+
+/*Header style*/
+.navbar{
+    min-height: 14vh;
+}
+.destop-action .sushi{
+    font-size: 1.5rem;
+    display: none;
+}
+
+.moblie-menu{
+    display: none;
+}
+
+
+
+/*Section Style*/
+ 
+
+
+
+/*footer Style*/
+
+/* MEDIA QUERIES*/
+@media screen and (max-width:780px){
+    .navlist , 
+    .destop-action .btn
+    {
+        display: none;
+    }
+    .destop-action .sushi{
+        display: block;
+    }
+    .moblie-menu{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 20rem;
+        padding: 2rem;
+        background: var(--eye-ball);
+        border: .1rem solid var(--gold-finger);
+    }
+}
